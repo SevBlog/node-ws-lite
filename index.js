@@ -42,7 +42,7 @@ const SUB_PATH = normalizePath(
  * ======================================================= */
 
 const IP_SOURCE_URL =
-  "https://raw.githubusercontent.com/lucas8864/WorkerVless2sub/refs/heads/main/addressesapi.txt";
+  "https://raw.githubusercontent.com/SevBlog/WorkerVless2sub/refs/heads/main/addressesapi.txt";
 
 /*
  * 每次最多随机选择 99 个 CFIP
